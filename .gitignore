@@ -1,0 +1,11 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Backup temporales (por si usas editores que los crean)
+*.backup
+*.bak
+*.tmp
+
+# Archivos de README original (ya tienes README.md)
+README.txt
