@@ -960,7 +960,7 @@ section {
 .whatsapp-float {
   position: fixed;
   right: var(--spacing-5);
-  bottom: var(--spacing-5);
+  bottom: var(--spacing-16);
   z-index: var(--z-high);
   display: inline-flex;
   align-items: center;
@@ -968,7 +968,7 @@ section {
   background: var(--accent-green);
   color: var(--color-text-inverse);
   border-radius: var(--radius-full);
-  padding: 0.9375rem 1.25rem;
+  padding: 10px;
   font-weight: var(--font-weight-black);
   box-shadow: var(--shadow-2xl);
   transition: transform var(--transition-base);
@@ -1128,9 +1128,8 @@ section {
   }
 
   .whatsapp-float {
-    left: var(--spacing-3);
-    right: var(--spacing-3);
-    justify-content: center;
+    bottom: var(--spacing-5);
+    padding: var(--spacing-2) var(--spacing-3);
   }
 }
 
